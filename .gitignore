@@ -1,0 +1,31 @@
+# Unreal generated
+DerivedDataCache/
+Intermediate/
+Saved/
+Binaries/
+Build/*/Binaries/
+Build/*/Intermediate/
+
+# IDE/OS
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.log
+*.DS_Store
+Thumbs.db
+
+# Optional: ignore local build artifacts
+*.VC.db
+*.opensdf
+*.sdf
+*.ipch
+
+# If you generate project files locally
+*.xcodeproj
+*.xcworkspace
+*.sln
+*.vcxproj*
+
